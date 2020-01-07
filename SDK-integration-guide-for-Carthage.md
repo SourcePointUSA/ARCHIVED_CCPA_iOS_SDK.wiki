@@ -19,7 +19,7 @@
    
       ```/usr/local/bin/carthage copy-frameworks```
      
-Also enable both the flag below script i.e. Show environment variables in build log flag and Run script only when installing flag
+Also enable both the flag below script i.e. **Show environment variables in build log** flag and **Run script only when installing** flag
 7. Add the paths to the frameworks under “Input Files": 
 
         $(SRCROOT)/Carthage/Build/iOS/CCPAConsentViewController.framework
