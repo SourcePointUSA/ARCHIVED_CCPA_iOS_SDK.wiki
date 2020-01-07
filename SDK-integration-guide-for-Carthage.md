@@ -18,7 +18,8 @@
 6. On your application targets’ Build Phases settings tab, click the + icon and choose New Run Script Phase. Create a Run Script in which you specify your shell (ex: /bin/sh), add the following contents to the script area below the shell:
    
       ```/usr/local/bin/carthage copy-frameworks```
-     Also enable the both the flag below script i.e. Show environment variables in build log flag and Run script only when installing flag
+     
+Also enable both the flag below script i.e. Show environment variables in build log flag and Run script only when installing flag
 7. Add the paths to the frameworks under “Input Files": 
 
         $(SRCROOT)/Carthage/Build/iOS/CCPAConsentViewController.framework
