@@ -1,4 +1,10 @@
 ## Swift
+1. Clone [CCPAConsentViewController](https://github.com/SourcePointUSA/CCPA_iOS_SDK/)'s repo.
+2. Copy the `CCPAConsentViewController` folder from the `CCPAConsentViewController` repo to your project. Make sure to select `Added folders: Create Groups` like shown in the picture below.
+![Select Added Folders: Create Groups](https://raw.githubusercontent.com/SourcePointUSA/ios-cmp-app/master/wiki/assets/CopyingConsentViewControllerFolder.png)
+
+3. You may now use `CCPAConsentViewController`
+
 ## Objective-C
 1. Clone [CCPAConsentViewController](https://github.com/SourcePointUSA/CCPA_iOS_SDK/)'s repo.
 2. Copy the `CCPAConsentViewController` folder from the `CCPAConsentViewController` repo to your project. Make sure to select `Added folders: Create Groups` like shown in the picture below.
