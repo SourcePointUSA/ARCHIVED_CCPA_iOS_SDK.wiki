@@ -1,0 +1,1 @@
+![SDKs Lifecycle methods](https://raw.githubusercontent.com/SourcePointUSA/CCPA_iOS_SDK/develop/wiki/assets/SDKsLifeCycle.svg)
