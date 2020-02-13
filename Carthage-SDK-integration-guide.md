@@ -4,7 +4,7 @@
 2. Open the Cartfile in Xcode, Run the following command to open the Cartfile:
 
          open -a Xcode Cartfile
-3. Add the following two frameworks into Cartfile :
+3. Add the following framework into Cartfile :
 
          github "https://github.com/SourcePointUSA/CCPA_iOS_SDK.git" == 1.0.1
 4. Close your Cartfile in Xcode and head back to Terminal. Run the following command:
